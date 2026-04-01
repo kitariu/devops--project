@@ -1,0 +1,6 @@
+__pycache__/    
+.venv/          
+node_modules/   
+dist/           
+.env           
+# (d'autres entrées seront ajoutées dans les modules suivants, comme Terraform)
